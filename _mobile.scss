@@ -12,31 +12,56 @@
         font-size: 16px;
         text-align: center;
     }
+    .hero-page__button {
+        height: 55px;
+        width: 285px;
+        font-size: 16px;
+        margin-top: 36px;
+    }
     .hero-page {
        background-image: url(./img/Vector.png);
        background-repeat: no-repeat;
        background-position: right top;
+       height: 700px;
     }
     .hero-page__container {
        display: flex;
        justify-content: center; 
        align-items: center;
     }
+    .star-1 { 
+        position: absolute;
+        height: 35px;
+        width: 35px;
+        top: 97px;
+        left: 38px;
+    }
+    .star-2 {
+        position: absolute;
+        height: 21px;
+        width: 21px;
+        top: 64px;
+        left: 92px;
+    }
+    .star-3 {
+        position: absolute;
+        height: 18px;
+        width: 18px;
+        top: 557px;
+        left: 273px;
+    }
+    .star-4 {
+        position: absolute;
+        height: 41px;
+        width: 39px;
+        top: 580px;
+        left: 304px;
+    }
     .star-5 {
         display: none;
     }
     .star-6 {
         display: none;
-    }
-    .star-3 {
-        position: absolute;
-        top: 557px;
-        left: 272px;
-    }
-    .star-4 {
-        position: absolute;
-        top: 580px;
-        left: 303px;
     }
     .content {
         display: none;
