@@ -114,6 +114,30 @@ html {
   height: 31px;
 }
 
+.star-7 {
+  position: absolute;
+  top: 2363px;
+  left: 1315px;
+}
+
+.star-8 {
+  position: absolute;
+  top: 2396px;
+  left: 1375px;
+}
+
+.star-9 {
+  position: absolute;
+  top: 5636px;
+  left: 1390px;
+}
+
+.star-10 {
+  position: absolute;
+  top: 5684px;
+  left: 1325px;
+}
+
 .content {
   background-image: url(./img/Star\ 1.png);
   background-repeat: no-repeat;
@@ -206,7 +230,7 @@ html {
   color: white;
   font-weight: 700;
   font-size: 64px;
-  padding-top: 94px;
+  padding-top: 46px;
 }
 
 .cart {
@@ -230,6 +254,52 @@ html {
 }
 
 .cart__item-two {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  width: 1200px;
+  background: #FFFFFF;
+  border-radius: 30px;
+  gap: 48px;
+}
+
+.cart__item-three {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  width: 1200px;
+  background: #FFFFFF;
+  border-radius: 30px;
+  gap: 48px;
+  justify-content: space-between;
+}
+
+.cart__item-four {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  width: 1200px;
+  background: #FFFFFF;
+  border-radius: 30px;
+  gap: 48px;
+}
+
+.cart__item-five {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  width: 1200px;
+  background: #FFFFFF;
+  border-radius: 30px;
+  gap: 48px;
+  justify-content: space-between;
+}
+
+.cart__item-six {
   display: flex;
   flex-direction: row;
   align-items: flex-start;
@@ -363,6 +433,18 @@ html {
   .star-6 {
     display: none;
   }
+  .star-7 {
+    display: none;
+  }
+  .star-8 {
+    display: none;
+  }
+  .star-9 {
+    display: none;
+  }
+  .star-10 {
+    display: none;
+  }
   .content {
     display: none;
   }
@@ -392,6 +474,38 @@ html {
     gap: 0px;
   }
   .cart__item-two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    width: 343px;
+    gap: 0px;
+  }
+  .cart__item-three {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    padding: 0px;
+    width: 343px;
+    gap: 0px;
+  }
+  .cart__item-four {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    width: 343px;
+    gap: 0px;
+  }
+  .cart__item-five {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    padding: 0px;
+    width: 343px;
+    gap: 0px;
+  }
+  .cart__item-six {
     display: flex;
     flex-direction: column;
     align-items: center;

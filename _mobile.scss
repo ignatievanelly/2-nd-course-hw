@@ -63,6 +63,18 @@
     .star-6 {
         display: none;
     }
+    .star-7 {
+       display: none;
+    }
+    .star-8 {
+       display: none;
+    }
+    .star-9 {
+       display: none;
+    }
+    .star-10 {
+       display: none;
+    }
     .content {
         display: none;
     }
@@ -92,6 +104,38 @@
         gap: 0px;
     }
     .cart__item-two {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0px;
+        width: 343px;
+        gap: 0px;
+    }
+    .cart__item-three {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        padding: 0px;
+        width: 343px;
+        gap: 0px;
+    }
+    .cart__item-four {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0px;
+        width: 343px;
+        gap: 0px;
+    }
+    .cart__item-five {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        padding: 0px;
+        width: 343px;
+        gap: 0px;
+    }
+    .cart__item-six {
         display: flex;
         flex-direction: column;
         align-items: center;
